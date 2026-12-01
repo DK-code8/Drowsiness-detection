@@ -36,3 +36,9 @@ desktop.ini
 *.jpeg
 *.png
 **/*(backup)*
+
+# Local-only: dataset folder, eye-crop experiment data and superseded notebook versions
+ML and Apps Project/Drowsiness_dataset_new/
+ML and Apps Project/eye_crops/
+ML and Apps Project/eye_crops_split/
+ML and Apps Project/Drowsiness Detection*.ipynb
